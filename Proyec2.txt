@@ -1,0 +1,20 @@
+Algoritmo sin_titulo
+	
+	Definir archivo1 Como Caracter
+	Definir archivo2 Como Caracter
+	Definir archivo3 Como Caracter
+	
+	archivo1 = "documento1.txt"
+	archivo2 = "documento2.txt"
+    archivo3 = "documento3.txt"
+	
+
+    Escribir  "git add  + archivo1"
+    Escribir  "git add  + archivo2"
+    Escribir "git add  + archivo3"
+	
+    Escribir "Se agregan los 3 archivos iniciales del proyecto"
+    Escribir "git commit -m " + mensaje
+	
+    Escribir "git push origin main"
+FinAlgoritmo
